@@ -7,7 +7,14 @@ const k = kaplay({
     background: [0, 0, 0],
     global: false,
     touchToMouse: true,
-    
+    buttons: {
+        jump: {
+            keyboard: ["space"],
+            mouse: "left",
+        },
+    },
+    debugKey: "o",
+    debug: true,
 });
 
 export default k;
