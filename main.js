@@ -9,6 +9,8 @@ kaboom({
 })
 
 load.assets()
+load.fonts()
+load.sounds()
 
 
 const scenes = {
