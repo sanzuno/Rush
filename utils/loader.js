@@ -9,6 +9,7 @@ export const load = {
         loadSprite("logo", "./assets/logo.png")
         loadSprite("coin", "./assets/coin.png")
         loadSprite("bridge", "./assets/Bridge.png")
+
       loadSprite("brick-tileset", "./assets/Brick_Tileset.png", {
             sliceX: 3,
             sliceY: 4,
@@ -49,6 +50,24 @@ export const load = {
                     loop: true,
                 }
             },
+        })
+        loadSprite("player", "./assets/Player.png", {
+        sliceX: 4,
+        sliceY: 6,
+        anims: {
+            idle: {
+            from: 0,
+            to: 3,
+            loop: true,
+            },
+            run: {
+            from: 4,
+            to: 7,
+            loop: true,
+            },
+            "jump-up": 8,
+            "jump-down": 9,
+        },
         })
 
         

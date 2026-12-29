@@ -1,4 +1,5 @@
 import { level1Layout, level1Mappings } from "./content/level1/level1Layout.js"
+import { Player } from "./entities/player.js"
 import kaboom from "./libs/kaboom.mjs"
 import { Level } from "./utils/level.js"
 import { load } from "./utils/loader.js"
