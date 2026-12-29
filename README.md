@@ -13,13 +13,13 @@ but this was a very good expirence
 Play it here:
 https://sanzuno.github.io/Rush/
 Made by **SANZUNO** 
-<img width="658" height="411" alt="{121ADD89-FBC9-455B-BC04-797C9FB59D7D}" src="https://github.com/user-attachments/assets/a8e2255c-e118-4fa8-aa67-403b0cb24f8e" />
+
 
 
 
 
 ## Also Remove 50min of lapse as i used different assets
-
+<img width="658" height="411" alt="{121ADD89-FBC9-455B-BC04-797C9FB59D7D}" src="https://github.com/user-attachments/assets/a8e2255c-e118-4fa8-aa67-403b0cb24f8e" />
 
 ## Controls
 
