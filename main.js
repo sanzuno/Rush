@@ -17,10 +17,12 @@ load.fonts()
 load.sounds()
 load.assets()
 const scenes = {
+
     menu: () => {
         uiManager.displayMainMenu()
     },
     1: () => {
+
 
         
 

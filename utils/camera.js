@@ -1,4 +1,4 @@
-import { load } from "./loader"
+import { load } from "./loader.js"
 
 export function attachCamera(attachedObj, offsetX, fixedY) {
     onUpdate(() => {
