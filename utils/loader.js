@@ -7,7 +7,7 @@ export const load = {
         loadSprite("void-1", "./assets/void1.png")
         loadSprite("void-2", "./assets/void2.png")
         loadSprite("logo", "./assets/logo.png")
-        loadSprite("coin", "./assets/coin.png")
+        loadSprite("coin", "./assets/Coin.png")
         loadSprite("bridge", "./assets/Bridge.png")
         loadSprite("coin-icon", "./assets/Coins_Ui.png")
         loadSprite("star-icon", "./assets/Stars_Ui.png")
