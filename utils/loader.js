@@ -9,6 +9,8 @@ export const load = {
         loadSprite("logo", "./assets/logo.png")
         loadSprite("coin", "./assets/coin.png")
         loadSprite("bridge", "./assets/Bridge.png")
+        loadSprite("coin-icon", "./assets/Coins_Ui.png")
+        loadSprite("star-icon", "./assets/Stars_Ui.png")
 
       loadSprite("brick-tileset", "./assets/Brick_Tileset.png", {
             sliceX: 3,
@@ -74,5 +76,8 @@ export const load = {
     },
     sounds: () => {
         loadSound("confirm-ui", "./assets/confirm-ui.wav")
+        loadSound("jump", "./assets/jump.wav")
+        loadSound("hit", "./assets/hit.wav")
+        loadSound("coin", "./assets/coin.wav")
     }
 }
